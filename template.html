@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Data Centre Policy Dashboard</title>
+<style>@font-face{font-family:Inter;src:url(data:font/woff2;base64,@@FONT@@);font-weight:100 900}@@CSS@@</style></head>
+<body>
+<header><div class="wrap bar"><strong class="brand"><i data-i="layers"></i>PolicyAtlas</strong>
+<nav><button id="explore" class="active"><i data-i="map"></i>Policy explorer</button><button id="compare"><i data-i="git-compare-arrows"></i>Compare states</button></nav>
+<button id="source"><i data-i="database"></i>Data source</button></div></header>
+<main class="wrap">
+<div class="title"><div><h1>India Data Centre Policy Dashboard</h1>
+<p>Comparative Assessment of State-Level Data Centre Policies and Energy-Related Incentives</p></div>
+<a id="export" download="India-data-centre-policies.csv"><i data-i="download"></i>Export CSV</a></div>
+<div id="metrics"></div>
+<section id="explorer">
+<article id="coverage">
+<div class="row top"><h2>Policy coverage</h2><button class="outline" id="find"><i data-i="search"></i>Find a state</button></div>
+<div id="canvas">
+<svg id="india" viewBox="-35 -5 570 510" aria-label="Interactive map of Indian states and union territories"></svg>
+<div class="tools"><button id="plus" aria-label="Zoom in"><i data-i="plus"></i></button><button id="minus" aria-label="Zoom out"><i data-i="minus"></i></button><button id="reset" aria-label="Reset map"><i data-i="maximize"></i></button></div>
+<div id="tip" hidden></div>
+</div>
+<div class="legend"><span>Selected</span><span>Policy available</span><span>Data unavailable</span></div>
+</article>
+<article id="panel"></article>
+</section>
+<article id="comparison" hidden></article>
+</main>
+<dialog><div class="row"><h2 id="heading"></h2><button aria-label="Close" id="close"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+<script>const [fields,records,geo,icons,csv]=@@DATA@@;
+@@JS@@</script>
+<!-- @@LICENSES@@ -->
+</body></html>

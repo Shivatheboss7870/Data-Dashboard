@@ -1,0 +1,51 @@
+State,Policy name,Year,Validity,Nodal agency,Targets,Min IT load (MW),Electricity duty benefit,Tariff subsidy (?/kWh),Min RE (%),RE requirement type,Green tariff or power reimbursement,RE banking,Open access and min load,Transmission and wheeling waiver,Cross-subsidy and additional surcharge waiver,Captive and group captive allowed,Captive RE benefits,"Dual grid, substation, 24x7 supply",Deemed distribution licensee,"Backup power (DG, battery)",Capital or interest subsidy,Stamp duty benefit,SGST and land benefits,Single-window clearance,Essential service status,Other incentives,Implementation status
+Gujarat,Viksit Gujarat Data Center Policy 2026-29,2026,3 years from notification,Dept of Science and Technology,"establishment of 7.5 GW data center capacity
+
+51% of the electricity consumption for core data center operations is sourced from green and renewbale energy",installed IT load of 150 or above shalle be eligible,"100% reimbursement, 20 years from the date of commencement of commercial operations",Power tariff reimbursement at the rate of INR 1 per unit for a period of 20 Years,Data center entity shall ensure that a minimum of 51% of the electricity consumtion for core data center operations is sourced from green and renewable energy.,Mandatory,No separate green incentive; ?1/unit applies to any power source,,Permitted as per prevailing regulations,,,,,"dual power
+supply to the Data Center Entity substation through two
+independent and electrically diverse incoming feeders",State government may facilitate and support data center entity for distribution licence application to GERC,Multi-level DG stacking allowed; BESS in eligible capex,"2.5% capital subsidy on EFCI (Eligible Fixed Capital investment) in Dholera only; 
+
+Interest subsidy up to 4% for 10 years (?25 crore/yr cap); ",100% reimbursement on stamp duty and registration fees (land lease or purchase),100% SGST reimbursement on purchase of plant and machinery for Data centers and building & allied infrastructure consumption for a period of 8 years),Facilitated via investor portals,"The operation, management, maintenance and support of Data Centers operating within State
+of Gujarat shall be treated as an ""Essential Service"" under Gujarat Essential Services
+Maintenance Act, 1972.",,Notified
+Uttar Pradesh,Uttar Pradesh Data Centre Policy 2026,2026,5 years,UP Electronics Corporation (UPLC),additional 2 GW+ capacity data center industry,"Data center park: Minimum 40 MW of total load capacity
+
+Data center unit:
+ More than 2 MW and less than 40 MW
+Note: Captive data Center Units shall not considered under this policy.
+
+Edge Data Centers:
+A minimum of 10 Data Centers with an individual Data Center’s minimum total load capacity as 50KW set up in UP and having a cumulative total load capacity of at least 2
+MW ","100% exemption, 10 years (listed for units)",,Target 50% by 2030,Incentive-linked,,Permitted each financial year as per UPERC rules,Permitted for Data center units operating outside Data center parks to purchase power at most competitive rates in open market.,"Exemption on 50% on intrastate wheeling/transmission charges; 
+
+Exemption of 75% on wheeling/transmisssion charges for in-state RE for  period of 25 years;
+
+100% intrastate charges on interstate purchase for period of 25 years
+
+This shall be limited to either of the below mentioned targets:
+(first 8 DC parks or Additonal 2 GW of DC capacity)",CSS applicable to a Data Center Units as per UPERC Regulations,Captive RE systems count in project cost,Land subsidy covers captive solar plants,"Dual grid: cheaper grid cost reimbursed (parks); 
+
+24x7 power supply with two dedicated feeders","Data Center Park shall be eligible for seeking license for power
+distribution and consumption within the Data Center Park as notified by UPERC
+
+Data Center Units will have the option to obtain Deemed
+Franchisee Status stipulations of the UPERC Regulations.",Multi-level DG stacking allowed,"Capital Subsidy: 
+7% capital subsidy on Eligible Fixed Capital Investment excluding land nad building cost.
+
+Interest Subsidy: Reimbursement of the interest subsidy shall be 60% of the annual interest paid for the
+initial 7 years on a Term Loan from Eligible Banks/Financial Institution.
+
+Land Subsidy:
+25% in Madhyanchal and Paschimanchal regions.
+50% in bundelkhand and Purvanchal regions.
+
+Dual Grid Power Subsidy:
+Dual Power Grid network shall be provided to the DC parks, wherein the cost of one grid shall be reimbursed to the DC parl (being the lower of the two)",100% exemption of stamp duty from government authority/entity; 50% exemption on second transaction,Land subsidy 25-50%,,"Non financial Incentives:
+Data center industry classified under essential services and maintenance act (ESMA) as an essential service provider.","Water Supply: 
+24*7 uninterrupted water supply at applicable  charges to DC parks/units. 
+Installation of water treatement plant as a part of common infrastructure
+
+Treated waste water reuse to reduce the freshwater dependency, water efficient cooling solutions, closed loop systems
+
+Building Norms:
+ ",Notified
